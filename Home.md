@@ -22,6 +22,5 @@ The MasterExtractor class has two inputs depending on two run configurations:
 
 ##To compile and run Command Line (Linux):   
 1. `git clone https://github.com/BigMechanismTableReading/TableReadingSystem.git`  
-2. `mvn compile`   
-3. 
+2. `mvn clean compile assembly:single`   
 
