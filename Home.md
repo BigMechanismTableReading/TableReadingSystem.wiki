@@ -9,16 +9,16 @@ If "Download Zip" from github:
 
 ###To run:  
 The MasterExtractor class has two inputs depending on two run configurations:  
-1. PMCIDs file - Asks for a single file listing the PMC ids to run the system on
-2. PMCID - Asks for a single PMCID to run the system on
+1. PMCIDs file - Asks for a single file listing the PMC ids to run the system on  
+2. PMCID - Asks for a single PMCID to run the system on  
 
+In Eclipse:
 1. Right click on Master Extractor -> Run As... -> Run Configurations  
-2. 
+2. Arguments: "(filename)" (1 or 2 depending on configuration) 
 
-
-In all cases it will run ProtoBuf generation on every file in the files directory.
-
-
+As jar:
+1. Package project as a jar   
+2. java ([optional but may be necessary] -Xmx16384m) -jar (jarname) "(filename)" (1 or 2 depending on configuration)
 
 ##To compile and run Command Line:
 
