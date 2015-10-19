@@ -20,5 +20,7 @@ The MasterExtractor class has two inputs depending on two run configurations:
 1. Package project as a jar   
 2. `java ([optional but may be necessary] -Xmx16384m) -jar (jarname) "(filename)" (1 or 2 depending on configuration)`
 
-##To compile and run Command Line:
+##To compile and run Command Line (Linux):   
+1. `git clone https://github.com/BigMechanismTableReading/TableReadingSystem.wiki.git`  
+2. 
 
