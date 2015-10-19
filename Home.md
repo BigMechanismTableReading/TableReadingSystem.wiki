@@ -18,7 +18,7 @@ The MasterExtractor class has two inputs depending on two run configurations:
 
 ####As jar:
 1. Package project as a jar   
-2. java ([optional but may be necessary] -Xmx16384m) -jar (jarname) "(filename)" (1 or 2 depending on configuration)
+2. `java ([optional but may be necessary] -Xmx16384m) -jar (jarname) "(filename)" (1 or 2 depending on configuration)`
 
 ##To compile and run Command Line:
 
