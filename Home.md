@@ -9,8 +9,8 @@ If "Download Zip" from github:
 
 ###To run:  
 The MasterExtractor class has two inputs depending on two run configurations:  
-"1" PMCIDs file - Asks for a single file listing the PMC ids to run the system on
-"2" PMCID - Asks for a single PMCID to run the system on
+1. PMCIDs file - Asks for a single file listing the PMC ids to run the system on
+2. PMCID - Asks for a single PMCID to run the system on
 
 1. Right click on Master Extractor -> Run As... -> Run Configurations  
 2. 
