@@ -18,9 +18,11 @@ The MasterExtractor class has two inputs depending on two run configurations:
 
 ####As jar:
 1. Package project as a jar   
-2. `java ([optional but may be necessary] -Xmx16384m) -jar (jarname) "(filename)" (1 or 2 depending on configuration)`
+2. `java ([optional but may be necessary] -Xmx16384m) -jar (jarname)`
+3. The application will wait for you to enter a 1 (list of PMCS) or 2 (single PMC file), then the path to file
 
-##To compile and run Command Line (Linux):   
+##To compile and run Command Line:   
 1. `git clone https://github.com/BigMechanismTableReading/TableReadingSystem.git`  
 2. `mvn clean compile assembly:single`   
+3. `java ([optional but may be necessary] -Xmx16384m) -jar BigMechanismTableReader-0.0.1-jar.with-dependencies.jar "(filename)" (1 or 2 depending on configuration)`
 
