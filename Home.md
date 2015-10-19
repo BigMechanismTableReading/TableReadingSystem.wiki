@@ -12,11 +12,11 @@ The MasterExtractor class has two inputs depending on two run configurations:
 1. PMCIDs file - Asks for a single file listing the PMC ids to run the system on  
 2. PMCID - Asks for a single PMCID to run the system on  
 
-In Eclipse:
+####In Eclipse:
 1. Right click on Master Extractor -> Run As... -> Run Configurations  
 2. Arguments: "(filename)" (1 or 2 depending on configuration) 
 
-As jar:
+####As jar:
 1. Package project as a jar   
 2. java ([optional but may be necessary] -Xmx16384m) -jar (jarname) "(filename)" (1 or 2 depending on configuration)
 
