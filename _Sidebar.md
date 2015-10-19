@@ -1,7 +1,7 @@
 **Intro**
-*[[About Big Mechanism]]
+* [[About Big Mechanism]]
 
 **Getting Started**
-*[[Requirements]]
-*[[Eclipse]]
-*[[Command Line]]
+* [[Requirements]]
+* [[Eclipse]]
+* [[Command Line]]
