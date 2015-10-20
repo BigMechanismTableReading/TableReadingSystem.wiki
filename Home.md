@@ -1,5 +1,12 @@
 #Welcome to the TableReadingSystem wiki!
 
+
+##To compile and run Command Line:   
+1. `git clone https://github.com/BigMechanismTableReading/TableReadingSystem.git`  
+2. `mvn clean compile assembly:single`   
+3. `java ([optional but may be necessary] -Xmx16384m) -jar BigMechanismTableReader-0.0.1-jar.with-dependencies.jar "(filename)" (0,1,2 or 3 depending on configuration)`
+
+
 ##Eclipse:
 ###To compile:
 If "Download Zip" from github:  
@@ -28,8 +35,4 @@ TableReader requires two inputs:
 1. Package project as a jar (choose TableReader.jar as your Main class) 
 2. `java ([optional but may be necessary] -Xmx16384m) -jar (jarname)`
 
-##To compile and run Command Line:   
-1. `git clone https://github.com/BigMechanismTableReading/TableReadingSystem.git`  
-2. `mvn clean compile assembly:single`   
-3. `java ([optional but may be necessary] -Xmx16384m) -jar BigMechanismTableReader-0.0.1-jar.with-dependencies.jar "(filename)" (0,1,2 or 3 depending on configuration)`
 
