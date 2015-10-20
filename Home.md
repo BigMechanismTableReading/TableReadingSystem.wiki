@@ -1,5 +1,19 @@
 #Welcome to the TableReadingSystem wiki!
 
+###To run:  
+TableReader requires two inputs:  
+1. The filename (and path) of a file with a list of PMCIDs to use as input (the corresponding files must be in the root directory of the project)  
+2. A number:  
+`0`: full Creates the tables from the original files, determines relevance 
+ 	then extracts information and writes to index cards  
+`1`: partial Uses already made protobufs and determines relevance 
+ 	then extracts information and writes to index cards  
+`2`: HTML partial For HTML Tables only Uses already made protobufs and determines 
+ 	relevance then extracts information and writes to index cards   
+`3`: Excel partial For Excel Tables only Uses already made protobufs and 
+ 	determines relevance then extracts information and writes to index cards
+
+
 
 ##To compile and run Command Line:   
 1. `git clone https://github.com/BigMechanismTableReading/TableReadingSystem.git`  
@@ -14,18 +28,6 @@ If "Download Zip" from github:
 2. Import -> Existing Projects into Workspace (can use zip file)
 3. Right click on the project -> Maven -> Update Project
 
-###To run:  
-TableReader requires two inputs:  
-1. The filename (and path) of a file with a list of PMCIDs to use as input (the corresponding files must be in the root directory of the project)  
-2. A number:  
-`0`: full Creates the tables from the original files, determines relevance 
- 	then extracts information and writes to index cards  
-`1`: partial Uses already made protobufs and determines relevance 
- 	then extracts information and writes to index cards  
-`2`: HTML partial For HTML Tables only Uses already made protobufs and determines 
- 	relevance then extracts information and writes to index cards   
-`3`: Excel partial For Excel Tables only Uses already made protobufs and 
- 	determines relevance then extracts information and writes to index cards
 
 ####In Eclipse:
 1. Right click on main.TableReader -> Run As... -> Run Configurations  
