@@ -7,6 +7,6 @@ Only use the master branch, do not use the development branch.
 **WARNING: DO NOT USE MASTER EXTRACTOR OR ANY OF THE WEBSCRAPING CLASSES AND METHODS OR YOU MAY GET BLOCKED FROM PUBMED**
 
 * [[Compiling and Running]]
-* [[Code organization]]
+* [[Organization]]
 * [[Usage directions]]
 
