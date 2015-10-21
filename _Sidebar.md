@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Code organization]]
 * [[Getting Started]]
 * [[Plugins]]
 * [[Examples]]
