@@ -1,4 +1,6 @@
-#Methods
+To produce index cards you can use the generated jar, run the code from Eclipse (in [Compiling and Running]) or use the two Methods below in your own code.
+
+##Methods
 Two methods are available as entry points into the Table Reading System. Both are in main.TableReader   
 1. `public static void extractFromList (ArrayList<Integer> PMCIDs, int extractType)`  
 2. `public static void extractFromFile(File ids, int extractType)`
