@@ -1,6 +1,7 @@
 ###To run:  
 To run the full system requires the following directories at the top level:
   * files, fries, tables, papers and index_cards   
+
 The following files at the top level:  
   * pom.xml, drugsuffixes.txt, 
   * ipi.HUMAN.xrefs, names.tsv, uniprot-taxonomy%3A-Mammalia+%5B40674%5D-.tab, yeast.tab.
