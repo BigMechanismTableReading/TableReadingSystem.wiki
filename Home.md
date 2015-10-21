@@ -1,5 +1,7 @@
 #Welcome to the TableReadingSystem wiki!
 
+* [[For information on how to compile and run|Compiling and Running]]
+
 ###To run:  
 TableReader requires two inputs:  
 1. The filename (and path) of a file with a list of PMCIDs to use as input (the corresponding files must be in the root directory of the project)  
