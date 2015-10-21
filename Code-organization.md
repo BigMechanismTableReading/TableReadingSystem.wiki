@@ -19,7 +19,7 @@ Determines whether or not a table is relevant
 Handles all aspects of extraction
 
 ##extract buffer-
-Automatically generated : DO NOT EDIT 
+Automatically generated : DO NOT EDIT   
 TableBuf classes
 
 ##extract lookup-
