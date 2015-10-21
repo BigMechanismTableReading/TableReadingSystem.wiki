@@ -3,13 +3,13 @@ Two methods are available as entry points into the Table Reading System. Both ar
 1. `public static void extractFromList (ArrayList<Integer> PMCIDs, int extractType)`  
    * PMCIDs - an `ArrayList<Integer>` of the PMCIDs (from PubMed) you wish to use
    * extractType - int which corresponds to extraction type   
-0: full Creates the tables from the original files, determines relevance 
+    0: full Creates the tables from the original files, determines relevance 
  	then extracts information and writes to index cards   
-1: partial Uses already made protobufs and determines relevance 
+    1: partial Uses already made protobufs and determines relevance 
  	then extracts information and writes to index cards   
-2: HTML partial For HTML Tables only Uses already made protobufs and determines 
+    2: HTML partial For HTML Tables only Uses already made protobufs and determines 
  	relevance then extracts information and writes to index cards   
-3: Excel partial For Excel Tables only Uses already made protobufs and 
+    3: Excel partial For Excel Tables only Uses already made protobufs and 
  	determines relevance then extracts information and writes to index cards   
 
 
