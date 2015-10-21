@@ -1,4 +1,4 @@
-To produce index cards you can use the generated jar, run the code from Eclipse (in [[Compiling and Running]]) or use the two Methods below in your own code.
+To produce index cards you can use the two Methods below in your own code. Please see requirements and instructions in [[Compiling and Running]] before this.
 
 ##Methods
 Two methods are available as entry points into the Table Reading System. Both are in main.TableReader   
