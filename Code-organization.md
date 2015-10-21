@@ -29,7 +29,7 @@ This package contains utility classes used to ground entities
 Reaction,Reaction Adder and all Reaction types
 
 ##nxml12integration-
-Integrates [Mihai's system](https://github.com/clulab/reach) 
+Integrates [Reach system](https://github.com/clulab/reach) 
 
 ##main-
 Main classes that this project can be run from
