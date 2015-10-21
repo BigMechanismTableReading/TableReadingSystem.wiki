@@ -1,4 +1,4 @@
 * [[Home]]
-* [[Code organization]]
+* [[Organization]]
 * [[Compiling and Running]]
 * [[Usage directions]]
