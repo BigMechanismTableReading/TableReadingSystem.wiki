@@ -11,30 +11,30 @@ The javadoc is in the doc folder
 
 
 
-##extract-
+##extract
 Handles scraping, table and text extraction
 
-##extract analysis-
+##extract analysis
 Determines whether or not a table is relevant
 Handles all aspects of extraction
 
-##extract buffer-
+##extract buffer
 Automatically generated : DO NOT EDIT   
 TableBuf classes
 
-##extract lookup-
+##extract lookup
 This package contains utility classes used to ground entities
 
-##extract types-
+##extract types
 Reaction,Reaction Adder and all Reaction types
 
-##nxml12integration-
+##nxml12integration
 Integrates [Reach system](https://github.com/clulab/reach) 
 
-##main-
+##main
 Main classes that this project can be run from
 
-##table contents-
+##table contents
 Contains all possible column contents, the ParticipantA class and dynamic typing
 
 
