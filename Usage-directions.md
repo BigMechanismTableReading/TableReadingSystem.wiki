@@ -11,7 +11,7 @@ Two methods are available as entry points into the Table Reading System. Both ar
 1.  	relevance then extracts information and writes to index cards   
 1.     3: Excel partial For Excel Tables only Uses already made protobufs and 
 1.  	determines relevance then extracts information and writes to index cards   
-1. `public static void extractFromFile(File ids, int extractType)`
+2. `public static void extractFromFile(File ids, int extractType)`
 
 
 
