@@ -22,10 +22,15 @@ TableReader requires two inputs:
 ##Eclipse:
 ###To compile:
 If "Download Zip" from github:  
-1. Make sure to have M2Eclipse, >=JDK1.7 installed  
+1. Make sure to have M2Eclipse, >=JDK1.8 installed (as of now it can be compiled with JDK1.7)
 2. Import -> Existing Projects into Workspace (can use zip file)
 3. Right click on the project -> Maven -> Update Project
 
+If "git clone" from github:
+1. Make sure to have M2Eclipse, >=JDK1.8 installed (as of now it can be compiled with JDK1.7)
+2. Import -> Git -> Projects from Git
+3. Use the 
+4. Right click on the project -> Maven -> Update Project 
 
 ####In Eclipse:
 1. Right click on main.TableReader -> Run As... -> Run Configurations  
