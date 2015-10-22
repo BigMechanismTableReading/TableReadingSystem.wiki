@@ -4,8 +4,6 @@ The TableReadingSystem generates index cards given a list of PMCIDs either by te
 
 Only use the master branch, do not use the development branch.
 
-**WARNING: DO NOT USE MASTER EXTRACTOR OR ANY OF THE WEBSCRAPING CLASSES AND METHODS OR YOU MAY GET BLOCKED FROM PUBMED**
-
 * [[Compiling and Running]]
 * [[Organization]]
 * [[Usage directions]]
