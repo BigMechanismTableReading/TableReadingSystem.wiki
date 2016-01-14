@@ -1,30 +1,30 @@
 ###To run:  
-To run the full system requires the following directories at the top level:
-  * files, fries, tables, papers and index_cards   
+To run the full system requires the following directories in the home directory specified in table.config:
+  * files, tables, papers and index_cards   
 
 The following files at the top level:  
   * pom.xml, drugsuffixes.txt, 
   * ipi.HUMAN.xrefs, names.tsv, uniprot-taxonomy%3A-Mammalia+%5B40674%5D-.tab, yeast.tab.
 
 
-TableReader requires two inputs:  
-  1. The filename (and path) of a file with a list of PMCIDs to use as input (the corresponding files must be in the root directory of the project)  
-  2. A number:  
-`0`: full Creates the tables from the original files, determines relevance 
- 	then extracts information and writes to index cards  
-`1`: partial Uses already made protobufs and determines relevance 
- 	then extracts information and writes to index cards  
-`2`: HTML partial For HTML Tables only Uses already made protobufs and determines 
- 	relevance then extracts information and writes to index cards   
-`3`: Excel partial For Excel Tables only Uses already made protobufs and 
- 	determines relevance then extracts information and writes to index cards
+TableReader requires one inputs:  table.config
+In table.config:
+* input_list=this is the list of PMCID's
+* output_file=currently not used
+* home_dir=the home directory where papers,files,tables and index_cards will be written to
+* table_dir=NO LONGER USED
+* file_dir=NO LONGER USED
+* paper_dir=NO LONGER USED
+* make_table=true if you want to make protobuf tables or false if you want to use ones in file
+* simple_reaction=false if you want to make relevancy test stricter (recommended) 
+* reaction_class=type of reaction (not currently used)
 
 
 
 ##To compile and run Command Line:   
 1. `git clone https://github.com/BigMechanismTableReading/TableReadingSystem.git`  
 2. `mvn clean compile assembly:single`   
-3. `java ([optional but may be necessary] -Xmx16384m) -jar BigMechanismTableReader-0.0.1-jar.with-dependencies.jar "(filename)" (0,1,2 or 3 depending on configuration)`
+3. `java ([optional but may be necessary] -Xmx16384m) -jar BigMechanismTableReader-0.0.1-jar.with-dependencies.jar table.config`
 
 
 ##Eclipse:
@@ -42,7 +42,7 @@ TableReader requires two inputs:
 
 ####In Eclipse:
 1. Right click on main.TableReader -> Run As... -> Run Configurations  
-2. Arguments: "(filename)" (0,1,2 or 3 depending on configuration) 
+2. Arguments: table.config
 
 ####As jar:
 1. Package project as a jar (choose TableReader.jar as your Main class) 
