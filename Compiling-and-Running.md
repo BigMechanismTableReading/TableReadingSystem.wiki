@@ -11,6 +11,7 @@ TableReader requires one inputs:  table.config
 In table.config:
 * input_list=this is the list of PMCID's
 * output_file=currently not used
+* log_file=where the log should be written to
 * home_dir=the home directory where papers,files,tables and index_cards will be written to
 * table_dir=NO LONGER USED
 * file_dir=NO LONGER USED
