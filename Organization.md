@@ -1,5 +1,5 @@
 #Directory Info
-To run the full system requires the following directories at the top level:
+To run the full system requires the following directories in the home directory (home_dir in table.config):
 files, fries, tables, papers and index_cards
 The following files at the top level:  
 pom.xml, drugsuffixes.txt, 
@@ -9,32 +9,41 @@ ipi.HUMAN.xrefs, names.tsv, uniprot-taxonomy%3A-Mammalia+%5B40674%5D-.tab, yeast
 see individual packages READMEs for more details
 The javadoc is in the doc folder
 
-
+##config
+An example table.config file and the Config class is here (to set configuration). You can use this table.config but make sure to specify the path
 
 ##extract
-Handles scraping, table and text extraction
 
-##extract analysis
-Determines whether or not a table is relevant
-Handles all aspects of extraction
 
-##extract buffer
-Automatically generated : DO NOT EDIT   
-TableBuf classes
+###extract.index
 
-##extract lookup
+###extract lookup
 This package contains utility classes used to ground entities
 
-##extract types
+###extract.types
 Reaction,Reaction Adder and all Reaction types
 
-##nxml12integration
-Integrates [Reach system](https://github.com/clulab/reach) 
+###extract.write
+
+
 
 ##main
-Main classes that this project can be run from
+Main classes (TableReader, RelevanceTester) that this project can be run from
+
+##nxml12integration
+Integrates [Reach system](https://github.com/clulab/reach)
+
+##relevance
+
+##tableBuilder
+
+###tableBuilder.extract
 
 ##table contents
 Contains all possible column contents, the ParticipantA class and dynamic typing
+
+##utils
+
+###utils.nxml
 
 
