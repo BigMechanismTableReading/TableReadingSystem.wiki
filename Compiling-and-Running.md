@@ -7,7 +7,7 @@ The following files at the top level:
   * ipi.HUMAN.xrefs, names.tsv, uniprot-taxonomy%3A-Mammalia+%5B40674%5D-.tab, yeast.tab.
 
 
-TableReader requires one inputs:  table.config
+TableReader requires one input:  table.config
 In table.config:
 * input_list=this is the list of PMCID's
 * output_file=currently not used
@@ -20,7 +20,9 @@ In table.config:
 * simple_reaction=false if you want to make relevancy test stricter (recommended) 
 * reaction_class=type of reaction (not currently used)
 
-
+##To use in code:
+1. intitialize TableReader (can use `init(String[] args)`
+2. `Extractor.extractFromList(ArrayList<Integer> pmc_ids)` or `Extract.extractFromID(Integer pmc_id)`
 
 ##To compile and run Command Line:   
 1. `git clone https://github.com/BigMechanismTableReading/TableReadingSystem.git`  
