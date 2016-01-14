@@ -21,7 +21,7 @@ In table.config:
 * reaction_class=type of reaction (not currently used)
 
 ##To use in code:
-1. intitialize TableReader (can use `init(String[] args)`
+1. intitialize TableReader (can use `init(String[] args)`)
 2. `Extractor.extractFromList(ArrayList<Integer> pmc_ids)` or `Extract.extractFromID(Integer pmc_id)`
 
 ##To compile and run Command Line:   
