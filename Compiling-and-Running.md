@@ -1,15 +1,17 @@
-###To run:  
+###Before running make sure:
 To run the full system requires the following directories in the home directory specified in table.config:
-  * files, tables, papers and index_cards   
-
+  * files, tables, papers and index_cards  
 The following files at the top level:  
   * pom.xml, drugsuffixes.txt, 
   * ipi.HUMAN.xrefs, names.tsv, uniprot-taxonomy%3A-Mammalia+%5B40674%5D-.tab, yeast.tab.
+If you are starting with .tar.gz files (downloaded from PubMed):
+  1. Use targz2html.jar to extract tables from nxml (and convert to html tables) and put the .html files and excel files into their respective folders (papers and files)
 
-
+###To run:  
+ 
 TableReader requires one input:  table.config
 In table.config:
-* input_list=this is the list of PMCID's
+* input_list=file name of the file with the list of PMCID's
 * log_file=where the log should be written to
 * home_dir=the home directory where papers,files,tables and index_cards will be written to
 * make_table=true if you want to make protobuf tables or false if you want to use ones in file
