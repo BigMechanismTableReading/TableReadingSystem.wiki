@@ -1,11 +1,11 @@
 ###Before running make sure:
-To run the full system requires the following directories in the home directory specified in table.config:
+1. To run the full system requires the following directories in the home directory specified in table.config:
   * files, tables, papers and index_cards  
-The following files at the top level:  
+2. The following files at the top level:  
   * pom.xml, drugsuffixes.txt, 
   * ipi.HUMAN.xrefs, names.tsv, uniprot-taxonomy%3A-Mammalia+%5B40674%5D-.tab, yeast.tab.
-If you are starting with .tar.gz files (downloaded from PubMed):
-  1. Use targz2html.jar to extract tables from nxml (and convert to html tables) and put the .html files and excel files into their respective folders (papers and files)
+3. If you are starting with .tar.gz files (downloaded from PubMed):
+  * Use targz2html.jar to extract tables from nxml (and convert to html tables) and put the .html files and excel files into their respective folders (papers and files). See [[Starting with .tar.gz files]]
 
 ###To run:  
  
