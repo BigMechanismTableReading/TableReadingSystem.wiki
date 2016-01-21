@@ -7,4 +7,6 @@ Only use the master branch, do not use the development branch.
 * [[Compiling and Running]]
 * [[Organization]]
 * [[Usage directions]]
+* [[Starting with .tar.gz files]]
+* [Data sets](https://github.com/BigMechanismTableReading/DataSets)
 
