@@ -10,6 +10,7 @@ These directories contain inputs/output from an example TableReader run using ta
 * tables - the protobuf output from the files 
 * papers - contains the html convered from nxml (in temp_nxml) 
 * index_cards - the output from the system
+
 #Packages
 see individual packages READMEs for more details
 The javadoc is in the doc folder
