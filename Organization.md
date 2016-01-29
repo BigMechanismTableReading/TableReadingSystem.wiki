@@ -4,7 +4,12 @@ files, fries, tables, papers and index_cards
 The following files at the top level:  
 pom.xml, drugsuffixes.txt, 
 ipi.HUMAN.xrefs, names.tsv, uniprot-taxonomy%3A-Mammalia+%5B40674%5D-.tab, yeast.tab.
-
+##files, papers, tables, index_cards
+These directories contain inputs/output from an example TableReader run using table.config (pmc ids in relevantTest.txt). 
+* files - contains the table html and excel documents 
+* tables - the protobuf output from the files 
+* papers - contains the html convered from nxml (in temp_nxml) 
+* index_cards - the output from the system
 #Packages
 see individual packages READMEs for more details
 The javadoc is in the doc folder
