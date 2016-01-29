@@ -10,5 +10,5 @@ Only use the master branch, do not use the development branch.
 * [[Starting with .tar.gz files]]
 * [Data sets](https://github.com/BigMechanismTableReading/DataSets)
 
-Additionally, the papers and files directories contain example input to the system, where the tables and index_cards directories contain the output from the system when given relevantTest.txt in table.config
+Additionally, there is example input/output. See [[Organization]] for more info.
 
